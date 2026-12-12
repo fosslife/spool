@@ -16,7 +16,7 @@ net access.
 
 Spool is made by Fosslife ("we", "us"). If you have a question about this policy,
  write to
-CONTACT_EMAIL.
+contact@fosslife.com.
 
 ## What Spool stores, and where
 
